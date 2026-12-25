@@ -1,0 +1,5 @@
+theme: jekyll-theme-minimal
+title: Clatter Cat
+lang: fr
+exclude:
+  - README.md
