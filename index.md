@@ -11,7 +11,9 @@ title: Clatter Cat, politique de confidentialité / privacy policy
 
 ## Politique de confidentialité de Clatter Cat
 
-Dernière mise à jour : 25 décembre 2026
+Dernière mise à jour : 29 décembre 2026
+
+Ce qui change : à partir de la version qui suit la 0.1.4, les statistiques d'usage sont actives par défaut et se désactivent dans les réglages du jeu. Le jeu utilise la bibliothèque de PostHog, qui ajoute des informations techniques à chaque envoi, et envoie quelques événements de plus. Un refus déjà donné est conservé. Les versions jusqu'à la 0.1.4 continuent de demander votre accord (fin de la section 4).
 
 ### 1. Qui nous sommes
 
@@ -26,27 +28,33 @@ Clatter Cat est un jeu pour Android édité par Arnaud Villani. Adresse postale�
 
 ### 3. Ce qui reste sur votre appareil
 
-Le jeu enregistre sur votre appareil votre progression (niveaux gagnés et meilleurs résultats), vos étoiles, le nombre d'essais par niveau, les explications et conseils déjà vus, vos réglages (son, vibrations, langue) et votre réponse à la question des statistiques. Il garde aussi un identifiant tiré au hasard (section 4) et, si l'envoi a échoué faute de réseau, les statistiques en attente d'envoi.
+Le jeu enregistre sur votre appareil votre progression (niveaux gagnés et meilleurs résultats), vos étoiles, le nombre d'essais par niveau, vos annulations restantes, les explications et conseils déjà vus, vos réglages (sons, musique, vibrations, langue) et votre choix sur les statistiques. Il garde aussi un identifiant tiré au hasard (section 4).
+
+Seulement quand les statistiques sont actives, il garde en plus le numéro du jour de votre dernier lancement (pour savoir si vous revenez), le niveau en cours avec le nombre de dés posés et sa durée (tant que vous ne l'avez ni terminé ni quitté), et ce dont la bibliothèque PostHog a besoin pour fonctionner. Tout cela est effacé quand vous désactivez les statistiques. Les versions jusqu'à la 0.1.4 gardent aussi les statistiques en attente d'envoi si le réseau a manqué.
 
 Ces données sont effacées quand vous désinstallez le jeu ou effacez ses données dans les réglages d'Android.
 
-### 4. Les statistiques d'usage (avec votre accord)
+### 4. Les statistiques d'usage (actives par défaut)
 
-Au premier lancement, le jeu vous demande si vous acceptez d'envoyer des statistiques d'usage. Tant que vous n'avez pas accepté, rien n'est envoyé. Si vous refusez, le jeu fonctionne de la même façon.
+Les statistiques d'usage sont actives par défaut : le jeu ne vous pose pas de question au premier lancement. Vous pouvez les désactiver à tout moment dans les réglages du jeu, section « Confidentialité », avec le bouton « Statistiques ». Une fois désactivées, plus aucune statistique n'est enregistrée ni envoyée, et le jeu fonctionne de la même façon. Si vous aviez refusé avec une version précédente, votre refus est conservé.
 
-Si vous acceptez, le jeu envoie à notre prestataire PostHog :
+Tant que les statistiques sont actives, le jeu envoie à notre prestataire PostHog :
 
-- des événements de jeu : début de session (avec le plus haut niveau atteint), niveau commencé, gagné ou perdu (numéro du niveau, chapitre, numéro de l'essai, nombre de tours, durée en secondes, étoiles, cœurs perdus, annulations utilisées ; pour une défaite, sa cause en un mot, par exemple plus de cœurs ou lune finie, ou le fait d'avoir quitté ou recommencé le niveau), et les cartes d'explication affichées ;
-- votre accord lui-même, au moment où vous le donnez ;
-- avec chaque événement : son heure, un identifiant de session tiré au hasard, un identifiant tiré au hasard que le jeu crée lui-même et garde sur l'appareil, la version du jeu et la plateforme (Android).
+- des événements de jeu : début de session (avec le plus haut niveau atteint, un mot qui dit si c'est votre premier lancement ou un retour et, pour un retour après au moins un jour, une tranche du nombre de jours : 1, 2 à 3, 4 à 7, 8 ou plus), niveau commencé, gagné ou perdu (numéro du niveau, chapitre, numéro de l'essai, nombre de tours, durée en secondes, étoiles, cœurs perdus, annulations utilisées ; pour une défaite, sa cause en un mot, par exemple plus de cœurs ou lune finie, ou le fait d'avoir quitté ou recommencé le niveau), niveau laissé ouvert quand le jeu a été fermé (envoyé au lancement suivant, avec le nombre de dés posés et la durée), et les cartes d'explication affichées ;
+- les étapes de vos premiers lancements, tant que vous n'avez gagné aucun niveau : accueil affiché, niveau commencé, étapes de la visite guidée vues ou passées, premier lancer, premier dé posé, premier niveau gagné, avec le temps écoulé en millisecondes ; et, si vous quittez le jeu avant la fin, la dernière étape et l'écran affiché ;
+- un résumé quand le jeu passe en arrière-plan : le temps passé au premier plan, le nombre de niveaux gagnés pendant ce temps (aucun, un, deux ou trois, quatre ou plus) et l'écran affiché ;
+- un identifiant tiré au hasard, que le jeu crée lui-même et garde sur l'appareil. Il ne vient ni de votre appareil, ni de votre compte, ni de l'identifiant publicitaire. Les réglages du jeu l'affichent ;
+- des informations techniques que la bibliothèque PostHog ajoute à chaque événement : le système (Android), le navigateur qui affiche le jeu et sa version, le type d'appareil et son modèle tels que ce navigateur les indique (ils peuvent être réduits à une valeur générique), la langue, la taille de l'écran et de la zone d'affichage, l'heure, des identifiants de session et de fenêtre tirés au hasard, un numéro tiré au hasard pour chaque événement et la version de la bibliothèque. Le jeu y ajoute un code court qui désigne la version installée, le même pour tous les joueurs de cette version.
 
-L'identifiant aléatoire ne vient ni de votre appareil, ni de votre compte, ni de l'identifiant publicitaire. Les envois ne comportent ni nom, ni e-mail, ni identifiant publicitaire, ni identifiant matériel, ni modèle d'appareil.
+Les envois ne comportent ni nom, ni e-mail, ni identifiant publicitaire, ni numéro de série. Le jeu en retire l'adresse de la page, le fuseau horaire et la chaîne complète d'identification du navigateur.
 
-Le jeu n'utilise pas la bibliothèque de PostHog : il envoie lui-même ces événements, par une connexion chiffrée (HTTPS), à un seul serveur, eu.i.posthog.com, sans cookie ni script. Comme tout serveur, celui de PostHog reçoit l'adresse IP de l'appareil avec chaque envoi. Dans notre projet PostHog, l'adresse IP n'est pas conservée (réglage « Discard client IP data » activé) ; PostHog peut en déduire, avant de l'écarter, une localisation approximative (pays, région, ville) qu'il ajoute aux événements.
+Ces envois passent par une connexion chiffrée (HTTPS) vers un seul serveur, eu.i.posthog.com. La bibliothèque n'enregistre ni votre écran, ni vos touchers, ne crée pas de profil et ne charge aucun script d'un autre serveur. Comme tout serveur, celui de PostHog reçoit l'adresse IP de l'appareil avec chaque envoi. Dans notre projet PostHog, l'adresse IP n'est pas conservée (réglage « Discard client IP data » activé) ; PostHog peut en déduire, avant de l'écarter, une localisation approximative (pays, région, ville) qu'il ajoute aux événements.
 
 Nous utilisons ces informations pour une seule finalité : comprendre comment le jeu est joué, corriger les niveaux trop durs ou injustes et améliorer le jeu. Nous ne les utilisons pas pour vous identifier, vous contacter ou vous faire de la publicité.
 
-Base légale : votre consentement (article 6, paragraphe 1, point a, du RGPD). Vous pouvez le retirer à tout moment dans les réglages du jeu, section « Confidentialité » ; l'envoi s'arrête aussitôt.
+Base légale : notre intérêt légitime à comprendre comment le jeu est joué et à l'améliorer (article 6, paragraphe 1, point f, du RGPD). Vous pouvez vous y opposer à tout moment, sans vous justifier, en désactivant les statistiques dans les réglages. Deux limites : la bibliothèque peut réécrire son identifiant aléatoire sur l'appareil jusqu'au lancement suivant, où il est effacé ; et si le réseau a refusé un envoi juste avant, elle peut le retenter quelques fois, depuis la mémoire seulement ; ces reprises sont perdues quand le jeu est fermé.
+
+**Versions jusqu'à la 0.1.4.** Ces versions posent la question au premier lancement et n'envoient rien sans votre accord, qui est alors la base légale (article 6, paragraphe 1, point a, du RGPD). Elles envoient elles-mêmes, sans la bibliothèque de PostHog, les débuts de session, les niveaux commencés, gagnés ou perdus et les cartes affichées, avec l'heure, les identifiants tirés au hasard, la version du jeu et la plateforme. Vous retirez votre accord au même endroit, dans les réglages.
 
 ### 5. Notre prestataire PostHog
 
@@ -62,9 +70,9 @@ Les événements envoyés à PostHog ne sont pas conservés au-delà de ce qui e
 
 ### 8. Vos droits
 
-Vous pouvez demander l'accès à vos données, leur rectification, leur effacement, la limitation ou l'opposition au traitement, et la portabilité. Vous pouvez retirer votre consentement à tout moment, sans effet sur ce qui a été fait avant.
+Vous pouvez demander l'accès à vos données, leur rectification, leur effacement, la limitation ou l'opposition au traitement, et la portabilité. Vous pouvez désactiver les statistiques à tout moment dans les réglages, sans effet sur ce qui a été envoyé avant.
 
-Écrivez-nous à arnaud.villani@gmail.com. Nous ne connaissons ni votre nom ni votre e-mail, et le jeu n'affiche pas encore l'identifiant aléatoire : nous pourrons avoir besoin d'informations pour retrouver vos événements (date et heure approximatives de vos parties, niveaux joués). Nous répondons dans un délai d'un mois.
+Écrivez-nous à arnaud.villani@gmail.com en indiquant l'identifiant affiché dans les réglages du jeu, section « Confidentialité » : nous ne connaissons ni votre nom ni votre e-mail, et c'est lui qui nous permet de retrouver vos événements et de les supprimer. Les versions jusqu'à la 0.1.4 ne l'affichent pas : indiquez alors la date et l'heure approximatives de vos parties et les niveaux joués. Nous répondons dans un délai d'un mois.
 
 Vous pouvez aussi saisir l'autorité de protection des données de votre pays ; en France, la CNIL (<https://www.cnil.fr>).
 
@@ -84,7 +92,9 @@ Ce texte décrit nos pratiques ; il ne constitue pas un conseil juridique.
 
 ## Clatter Cat privacy policy
 
-Last updated: December 25, 2026
+Last updated: December 29, 2026
+
+What changes: from the version after 0.1.4, usage statistics are on by default and can be turned off in the game settings. The game uses the PostHog library, which adds technical information to each request, and sends a few more events. A refusal already given is kept. Versions up to 0.1.4 still ask for your consent (end of section 4).
 
 ### 1. Who we are
 
@@ -99,27 +109,33 @@ Clatter Cat is an Android game published by Arnaud Villani. Postal address: on r
 
 ### 3. What stays on your device
 
-The game stores on your device your progress (levels won and best results), your stars, the number of attempts per level, the explanations and tips already seen, your settings (sound, vibration, language) and your answer to the statistics question. It also keeps a random identifier (section 4) and, if sending failed for lack of network, the statistics waiting to be sent.
+The game stores on your device your progress (levels won and best results), your stars, the number of attempts per level, your remaining undos, the explanations and tips already seen, your settings (sounds, music, vibration, language) and your choice about statistics. It also keeps a random identifier (section 4).
+
+Only while statistics are on, it also keeps the number of the day of your last launch (to know whether you come back), the level in progress with the number of dice placed and its duration (until you finish or leave it), and what the PostHog library needs to work. All of this is erased when you turn statistics off. Versions up to 0.1.4 also keep statistics waiting to be sent when the network failed.
 
 This data is erased when you uninstall the game or clear its data in Android settings.
 
-### 4. Usage statistics (with your consent)
+### 4. Usage statistics (on by default)
 
-On first launch, the game asks whether you agree to send usage statistics. Until you agree, nothing is sent. If you decline, the game works the same.
+Usage statistics are on by default: the game does not ask you a question on first launch. You can turn them off at any time in the game settings, "Privacy" section, with the "Statistics" button. Once they are off, no statistics are recorded or sent, and the game works the same. If you declined with an earlier version, your refusal is kept.
 
-If you agree, the game sends to our provider PostHog:
+While statistics are on, the game sends to our provider PostHog:
 
-- game events: session start (with the highest level reached), level started, won or lost (level number, chapter, attempt number, number of turns, duration in seconds, stars, hearts lost, undos used; for a loss, its cause in one word, for example no hearts left or moon over, or the fact that the level was left or restarted), and the explanation cards shown;
-- your consent itself, when you give it;
-- with each event: its time, a random session identifier, a random identifier the game creates itself and keeps on the device, the game version and the platform (Android).
+- game events: session start (with the highest level reached, a word saying whether this is your first launch or a return and, for a return after at least one day, a range of days: 1, 2 to 3, 4 to 7, 8 or more), level started, won or lost (level number, chapter, attempt number, number of turns, duration in seconds, stars, hearts lost, undos used; for a loss, its cause in one word, for example no hearts left or moon over, or the fact that the level was left or restarted), level left open when the game was closed (sent at the next launch, with the number of dice placed and the duration), and the explanation cards shown;
+- the steps of your first launches, as long as you have not won a level: home screen shown, level started, guided tour steps seen or skipped, first roll, first die placed, first level won, with the time elapsed in milliseconds; and, if you leave the game before the end, the last step and the screen shown;
+- a summary when the game goes to the background: the time spent in the foreground, the number of levels won during that time (none, one, two or three, four or more) and the screen shown;
+- a random identifier that the game creates itself and keeps on the device. It does not come from your device, your account or the advertising ID. The game settings display it;
+- technical information the PostHog library adds to each event: the system (Android), the browser that displays the game and its version, the device type and model as that browser reports them (they may be reduced to a generic value), the language, the size of the screen and of the display area, the time, random session and window identifiers, a random number for each event and the library version. The game adds a short code for the installed version, the same for every player of that version.
 
-The random identifier does not come from your device, your account or the advertising ID. What is sent contains no name, email, advertising ID, hardware identifier or device model.
+What is sent contains no name, email, advertising ID or serial number. The game removes the page address, the time zone and the full browser identification string.
 
-The game does not use the PostHog library: it sends these events itself, over an encrypted connection (HTTPS), to a single server, eu.i.posthog.com, with no cookie and no script. Like any server, PostHog's receives the device's IP address with each request. In our PostHog project the IP address is not stored (setting "Discard client IP data" on); before discarding it, PostHog may derive an approximate location (country, region, city) that it adds to the events.
+These requests go over an encrypted connection (HTTPS) to a single server, eu.i.posthog.com. The library does not record your screen or your taps, creates no profile and loads no script from another server. Like any server, PostHog's receives the device's IP address with each request. In our PostHog project the IP address is not stored (setting "Discard client IP data" on); before discarding it, PostHog may derive an approximate location (country, region, city) that it adds to the events.
 
 We use this information for one purpose only: understanding how the game is played, fixing levels that are too hard or unfair, and improving the game. We do not use it to identify you, contact you or show you ads.
 
-Legal basis: your consent (GDPR, Article 6(1)(a)). You can withdraw it at any time in the game settings, "Privacy" section; sending stops at once.
+Legal basis: our legitimate interest in understanding how the game is played and improving it (GDPR, Article 6(1)(f)). You can object at any time, without giving a reason, by turning statistics off in the settings. Two limits: the library may write its random identifier on the device again until the next launch, when it is erased; and if the network refused a request just before, it may retry it a few times, from memory only; these retries are lost when the game is closed.
+
+**Versions up to 0.1.4.** These versions ask the question on first launch and send nothing without your consent, which is then the legal basis (GDPR, Article 6(1)(a)). They send by themselves, without the PostHog library, session starts, levels started, won or lost and cards shown, with the time, the random identifiers, the game version and the platform. You withdraw your consent in the same place, in the settings.
 
 ### 5. Our provider PostHog
 
@@ -135,9 +151,9 @@ Events sent to PostHog are kept no longer than needed to analyse the game, and a
 
 ### 8. Your rights
 
-You can ask for access to your data, its correction or erasure, restriction of or objection to processing, and portability. You can withdraw your consent at any time, without affecting what was done before.
+You can ask for access to your data, its correction or erasure, restriction of or objection to processing, and portability. You can turn statistics off at any time in the settings, without affecting what was sent before.
 
-Write to arnaud.villani@gmail.com. We know neither your name nor your email, and the game does not display the random identifier yet: we may need some details to find your events (approximate date and time of your games, levels played). We answer within one month.
+Write to arnaud.villani@gmail.com with the identifier shown in the game settings, "Privacy" section: we know neither your name nor your email, and it is what lets us find your events and delete them. Versions up to 0.1.4 do not display it: in that case, give the approximate date and time of your games and the levels played. We answer within one month.
 
 You can also complain to the data protection authority of your country; in France, the CNIL (<https://www.cnil.fr>).
 
