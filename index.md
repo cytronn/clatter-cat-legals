@@ -11,9 +11,9 @@ title: Clatter Cat, politique de confidentialité / privacy policy
 
 ## Politique de confidentialité de Clatter Cat
 
-Dernière mise à jour : 29 décembre 2026
+Dernière mise à jour : 31 décembre 2026
 
-Ce qui change : à partir de la version qui suit la 0.1.4, les statistiques d'usage sont actives par défaut et se désactivent dans les réglages du jeu. Le jeu utilise la bibliothèque de PostHog, qui ajoute des informations techniques à chaque envoi, et envoie quelques événements de plus. Un refus déjà donné est conservé. Les versions jusqu'à la 0.1.4 continuent de demander votre accord (fin de la section 4).
+Ce qui change : à partir de la version 0.1.5, les statistiques d'usage sont actives par défaut et se désactivent dans les réglages du jeu. Le jeu utilise la bibliothèque de PostHog, qui ajoute des informations techniques à chaque envoi, et envoie quelques événements de plus. Depuis le 31 décembre 2026, cette page détaille aussi ce que ces événements disent d'une partie : votre avancée, vos pauses, vos touchers sans effet et les indices du tutoriel (section 4). Un refus déjà donné est conservé. Les versions jusqu'à la 0.1.4 continuent de demander votre accord (fin de la section 4).
 
 ### 1. Qui nous sommes
 
@@ -40,9 +40,11 @@ Les statistiques d'usage sont actives par défaut : le jeu ne vous pose pas de 
 
 Tant que les statistiques sont actives, le jeu envoie à notre prestataire PostHog :
 
-- des événements de jeu : début de session (avec le plus haut niveau atteint, un mot qui dit si c'est votre premier lancement ou un retour et, pour un retour après au moins un jour, une tranche du nombre de jours : 1, 2 à 3, 4 à 7, 8 ou plus), niveau commencé, gagné ou perdu (numéro du niveau, chapitre, numéro de l'essai, nombre de tours, durée en secondes, étoiles, cœurs perdus, annulations utilisées ; pour une défaite, sa cause en un mot, par exemple plus de cœurs ou lune finie, ou le fait d'avoir quitté ou recommencé le niveau), niveau laissé ouvert quand le jeu a été fermé (envoyé au lancement suivant, avec le nombre de dés posés et la durée), et les cartes d'explication affichées ;
-- les étapes de vos premiers lancements, tant que vous n'avez gagné aucun niveau : accueil affiché, niveau commencé, étapes de la visite guidée vues ou passées, premier lancer, premier dé posé, premier niveau gagné, avec le temps écoulé en millisecondes ; et, si vous quittez le jeu avant la fin, la dernière étape et l'écran affiché ;
-- un résumé quand le jeu passe en arrière-plan : le temps passé au premier plan, le nombre de niveaux gagnés pendant ce temps (aucun, un, deux ou trois, quatre ou plus) et l'écran affiché ;
+- des événements de jeu : début de session (avec le plus haut niveau atteint, un mot qui dit si c'est votre premier lancement ou un retour et, pour un retour après au moins un jour, une tranche du nombre de jours : 1, 2 à 3, 4 à 7, 8 ou plus), niveau commencé, gagné ou perdu (numéro du niveau, chapitre, numéro de l'essai, règle du jeu que le niveau fait découvrir ou pratiquer, code court qui désigne le contenu du niveau, le même pour tous les joueurs), et niveau laissé ouvert quand le jeu a été fermé (envoyé au lancement suivant, avec le nombre de dés posés et la durée) ;
+- à la fin d'un niveau, des totaux sur la partie : nombre de tours et de dés posés, durée en secondes, étoiles, cœurs perdus, objets sauvés et objectif du niveau, annulations utilisées et restantes, nombre de reprises après une défaite, nombre de touchers sans effet (coup refusé par les règles, ou annulation indisponible), nombre de pauses de 10 secondes ou plus sans toucher l'écran et durée de la plus longue ; pour une défaite, sa cause en un mot, par exemple plus de cœurs ou lune finie, ou le fait d'avoir quitté ou recommencé le niveau. Ce sont des nombres : ni l'endroit ni le moment de chaque toucher ne sont envoyés ;
+- les indices du tutoriel : lequel s'affiche, à quel niveau, et en combien de secondes vous faites le geste montré ;
+- les étapes de vos premiers lancements, tant que vous n'avez gagné aucun niveau : accueil affiché, niveau commencé, premier lancer, premier dé posé, premier niveau gagné, avec le temps écoulé en millisecondes ; et, si vous quittez le jeu avant la fin, la dernière étape et l'écran affiché ;
+- un résumé quand le jeu passe en arrière-plan : le temps passé au premier plan, le nombre de niveaux gagnés pendant ce temps (aucun, un, deux ou trois, quatre ou plus), l'écran affiché, le niveau et le tour où vous en êtes et l'indice du tutoriel affiché, s'il y en a un ;
 - un identifiant tiré au hasard, que le jeu crée lui-même et garde sur l'appareil. Il ne vient ni de votre appareil, ni de votre compte, ni de l'identifiant publicitaire. Les réglages du jeu l'affichent ;
 - des informations techniques que la bibliothèque PostHog ajoute à chaque événement : le système (Android), le navigateur qui affiche le jeu et sa version, le type d'appareil et son modèle tels que ce navigateur les indique (ils peuvent être réduits à une valeur générique), la langue, la taille de l'écran et de la zone d'affichage, l'heure, des identifiants de session et de fenêtre tirés au hasard, un numéro tiré au hasard pour chaque événement et la version de la bibliothèque. Le jeu y ajoute un code court qui désigne la version installée, le même pour tous les joueurs de cette version.
 
@@ -92,9 +94,9 @@ Ce texte décrit nos pratiques ; il ne constitue pas un conseil juridique.
 
 ## Clatter Cat privacy policy
 
-Last updated: December 29, 2026
+Last updated: December 31, 2026
 
-What changes: from the version after 0.1.4, usage statistics are on by default and can be turned off in the game settings. The game uses the PostHog library, which adds technical information to each request, and sends a few more events. A refusal already given is kept. Versions up to 0.1.4 still ask for your consent (end of section 4).
+What changes: from version 0.1.5, usage statistics are on by default and can be turned off in the game settings. The game uses the PostHog library, which adds technical information to each request, and sends a few more events. Since December 31, 2026, this page also details what these events say about a game: your progress, your pauses, your taps with no effect and the tutorial hints (section 4). A refusal already given is kept. Versions up to 0.1.4 still ask for your consent (end of section 4).
 
 ### 1. Who we are
 
@@ -121,9 +123,11 @@ Usage statistics are on by default: the game does not ask you a question on firs
 
 While statistics are on, the game sends to our provider PostHog:
 
-- game events: session start (with the highest level reached, a word saying whether this is your first launch or a return and, for a return after at least one day, a range of days: 1, 2 to 3, 4 to 7, 8 or more), level started, won or lost (level number, chapter, attempt number, number of turns, duration in seconds, stars, hearts lost, undos used; for a loss, its cause in one word, for example no hearts left or moon over, or the fact that the level was left or restarted), level left open when the game was closed (sent at the next launch, with the number of dice placed and the duration), and the explanation cards shown;
-- the steps of your first launches, as long as you have not won a level: home screen shown, level started, guided tour steps seen or skipped, first roll, first die placed, first level won, with the time elapsed in milliseconds; and, if you leave the game before the end, the last step and the screen shown;
-- a summary when the game goes to the background: the time spent in the foreground, the number of levels won during that time (none, one, two or three, four or more) and the screen shown;
+- game events: session start (with the highest level reached, a word saying whether this is your first launch or a return and, for a return after at least one day, a range of days: 1, 2 to 3, 4 to 7, 8 or more), level started, won or lost (level number, chapter, attempt number, the game rule the level introduces or practises, a short code for the level's content, the same for every player), and level left open when the game was closed (sent at the next launch, with the number of dice placed and the duration);
+- at the end of a level, totals about the game: number of turns and of dice placed, duration in seconds, stars, hearts lost, objects saved and the level's goal, undos used and left, number of times you resumed after a loss, number of taps with no effect (a move the rules refuse, or an undo that is not available), number of pauses of 10 seconds or more without touching the screen and the length of the longest one; for a loss, its cause in one word, for example no hearts left or moon over, or the fact that the level was left or restarted. These are numbers: neither the place nor the time of each tap is sent;
+- the tutorial hints: which one is shown, on which level, and how many seconds you take to make the gesture it shows;
+- the steps of your first launches, as long as you have not won a level: home screen shown, level started, first roll, first die placed, first level won, with the time elapsed in milliseconds; and, if you leave the game before the end, the last step and the screen shown;
+- a summary when the game goes to the background: the time spent in the foreground, the number of levels won during that time (none, one, two or three, four or more), the screen shown, the level and turn you are at and the tutorial hint shown, if any;
 - a random identifier that the game creates itself and keeps on the device. It does not come from your device, your account or the advertising ID. The game settings display it;
 - technical information the PostHog library adds to each event: the system (Android), the browser that displays the game and its version, the device type and model as that browser reports them (they may be reduced to a generic value), the language, the size of the screen and of the display area, the time, random session and window identifiers, a random number for each event and the library version. The game adds a short code for the installed version, the same for every player of that version.
 
